@@ -1,0 +1,91 @@
+{
+  "mode": "run",
+  "created_at_utc": "2026-12-17T12:56:19.359591+00:00",
+  "model_identity": {
+    "model": "qwen3:8b-q4_K_M",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "ollama_version": "0.13.0",
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "timeout_seconds": 120
+  },
+  "hardware": "arm64",
+  "python": "3.15.2",
+  "input_hashes": {
+    "targets": "60611a2e36d2e8a8c715bcf1e63c6a7065725013c31068b660e77aae889640d4",
+    "rules": "2f0e75b1e084b112c9c13d3f3908c273ede5749ea76ca0af99a49b5f4b60e2de",
+    "system": "3c8fe24c468a1ca2988670ffaadfcb01282b853476471865b70058464436a6b3",
+    "source": "92034ebc72655c87833dbd2dfa3c9fc4453a5981b67a7c35cd69477bca173dfe",
+    "baseline": "3d3ff3cc96cbdb98561f6ac722b8abc586613d8ecbd8604a4f4ff393c78962d2",
+    "coding_note": "3843b9d340e864e6651cca7fdc6a755bc20dff0b922dfafddac9fa696aec26d0",
+    "correspondences": "e70460ea8a12c7cbb53a08378d87329e5195055fc4f4a108319a5c43e0b2ede8"
+  },
+  "runner_sha256": "4a2afc075e8c35cdfcc902c2c368fb0561d908757417b619f4444018b209eb07",
+  "schema_sha256": "ccecd9be80063ef6ec5d117eb91049101cb6692496dd270e3007d6714b37539f",
+  "guideline_version": "creoles-pos-draft-v1",
+  "target_register_version": "dakoe-letters-development-v1",
+  "selection": {
+    "version": "dakoe-letters-development-v1",
+    "source_id": "dakoe-basse-terre-letters-1849",
+    "source_file": "readme3.txt",
+    "source_sha256": "92034ebc72655c87833dbd2dfa3c9fc4453a5981b67a7c35cd69477bca173dfe",
+    "split": "development",
+    "sharing": "local_only",
+    "selection_note": "Hand-selected occurrences in working spans from the two July 1849 letters as supplied, and one French editorial control. Model targets include three ca contexts, a and à, participant forms, paka, a lexical verb and a noun. An attached-digit form goes to boundary review. The French editorial control goes to language review. Preliminary tokens preserve exact source forms and offsets. UPOS candidates are blank pending linguistic review.",
+    "targets": [
+      {
+        "id": "D001:6"
+      },
+      {
+        "id": "D001:21"
+      },
+      {
+        "id": "D002:1"
+      },
+      {
+        "id": "D002:2"
+      },
+      {
+        "id": "D002:3"
+      },
+      {
+        "id": "D002:19",
+        "route": "BOUNDARY_REVIEW"
+      },
+      {
+        "id": "D003:4"
+      },
+      {
+        "id": "D003:26"
+      },
+      {
+        "id": "D004:16"
+      },
+      {
+        "id": "D004:17"
+      },
+      {
+        "id": "D005:24"
+      },
+      {
+        "id": "D006:12"
+      },
+      {
+        "id": "D006:15"
+      },
+      {
+        "id": "D007:5",
+        "route": "LANGUAGE_REVIEW"
+      }
+    ]
+  },
+  "conditions": [
+    "L2"
+  ],
+  "source_rows_checked": 211
+}
