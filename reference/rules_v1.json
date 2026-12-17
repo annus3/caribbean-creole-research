@@ -1,0 +1,33 @@
+{
+  "version": "creoles-pos-draft-v1",
+  "sources": {
+    "coding_note": {"file": "Probleme Kodierung.docx", "sha256": "3843b9d340e864e6651cca7fdc6a755bc20dff0b922dfafddac9fa696aec26d0"},
+    "correspondences": {"file": "Correspondences Relevant for POS Tagging.docx", "sha256": "e70460ea8a12c7cbb53a08378d87329e5195055fc4f4a108319a5c43e0b2ede8"}
+  },
+  "rules": [
+    {"id": "POS-CA", "forms": ["ca", "ça"], "locator": "Coding problems: ca / ça", "diagnostic": "Inspect whether the token contributes progressive meaning to a predicate or has a demonstrative use. Compare independent nominal use and use with a noun where the passage supplies evidence.", "limit": "Accent and preverbal position alone are insufficient. The UPOS mapping for the progressive use is open."},
+    {"id": "POS-A", "forms": ["a", "à"], "locator": "Coding problems: a and French-derived à", "diagnostic": "Check evidence for future marking, a relation between nominal expressions, or a prepositional complement, including a possible French construction.", "limit": "Spelling and a French-looking complement alone cannot establish the construction or language. The mapping for future and genitive uses is open."},
+    {"id": "POS-PA", "forms": ["pa", "pas"], "locator": "Coding problems: pa", "diagnostic": "Look for support for negation versus possession or genitive use where applicable. Analyze attested pas in its own construction.", "limit": "The form pas does not inherit the labels or variant status of pa. The UPOS mapping for negation in this pilot is open."},
+    {"id": "POS-MOIN", "forms": ["moins", "moé", "moin", "mo", "moi", "to", "toi"], "locator": "Coding problems: moins / moé and mo/to vs. moi/toi", "diagnostic": "Distinguish a quantity reading from a participant reading where both are plausible. Use syntactic position as evidence and keep subject or complement separate from POS.", "limit": "Spelling alone cannot establish a variant link or the clause role."},
+    {"id": "POS-BA", "forms": ["ba", "bay", "baille"], "locator": "Coding problems: ba / bay; local pilot for baille", "diagnostic": "Look for an independent giving predicate or a dative use in a larger verb construction. Consider an intermediate reading where the context supports it.", "limit": "The relation of baille to ba or bay is unapproved. A nearby participant alone is insufficient."},
+    {"id": "POS-OU-I", "forms": ["ou", "i"], "locator": "Coding problems: ou and i", "diagnostic": "Compare participant, coordinator and locative/interrogative readings for ou where appropriate. Check i or I against pronoun and editorial numeral possibilities.", "limit": "Preserve case. Modern usage or the same spelling across varieties is insufficient."},
+    {"id": "PILOT-YO", "forms": ["yo"], "locator": "Historical pilot: H003", "diagnostic": "Inspect the predicate and adjacent noun phrases. Distinguish a participant expression from a possible nominal function if the context warrants it.", "limit": "Position alone is insufficient. The card supplies no historical rule based on Haitian or Martinican labels."},
+    {"id": "PILOT-TMA", "forms": ["ka", "té", "ké"], "locator": "Historical pilot: H001–H004 research questions", "diagnostic": "Look for a contribution to tense, mood, or aspect and distinguish it from a lexical predicate where the evidence permits.", "limit": "The project UPOS mapping for preverbal TMA uses is open."}
+  ],
+  "correspondences": [
+    {"id": "COR-FINAL-R", "form_keys": ["vini", "pati"], "locator": "Loss of final /r/", "examples": ["venir → vini", "partir → pati"]},
+    {"id": "COR-POSTVOCALIC-R", "form_keys": ["pòt"], "locator": "Loss of post-vocalic /r/", "examples": ["porte → pòt"]},
+    {"id": "COR-UNROUND-Y", "form_keys": ["jezi", "di", "repiblique", "plitot"], "locator": "Unrounding of /y/", "examples": ["Jésus → Jezi", "du → di", "République → Repiblique", "plutôt → plitot"]},
+    {"id": "COR-UNROUND-OE", "form_keys": ["dé", "pé"], "locator": "Unrounding of /ø, œ/", "examples": ["deux → dé", "peur → pé"]},
+    {"id": "COR-GLIDE", "form_keys": ["kuit", "kwit", "lannuit", "lanwit"], "locator": "Glide formation", "examples": ["cuit → kuit / kwit", "la nuit → lannuit / lanwit"]},
+    {"id": "COR-RETENTION-WE", "form_keys": ["moé"], "locator": "Absence of vowel lowering", "examples": ["moi → moé"]},
+    {"id": "COR-CLUSTER", "form_keys": ["tab", "pren"], "locator": "Consonant-cluster reduction", "examples": ["table → tab", "prendre → pren"]},
+    {"id": "COR-APHERESIS", "form_keys": ["barassés", "rive", "tende"], "locator": "Apheresis", "examples": ["embarrassé → barassés", "arriver → rive", "entendre → tende"]},
+    {"id": "COR-PALATAL", "form_keys": ["quiember"], "locator": "Palatalization of dental stops", "examples": ["tiens bien → quiember"]},
+    {"id": "COR-AGGLUTINATION", "form_keys": ["larivé", "diven"], "locator": "Determiner agglutination", "examples": ["l'arrivée → larivé", "du vin → diven"]},
+    {"id": "COR-LIAISON-N", "form_keys": ["zwezo", "zoreille", "zoreil"], "locator": "Liaison consonant incorporation", "examples": ["les oiseaux → zwezo", "oreille → zoreille/zoreil"]},
+    {"id": "COR-RAISING", "form_keys": ["lendimain", "primié", "primier", "chimin", "divenir"], "locator": "Raising / change of unstressed /ə/ to /i/", "examples": ["lendemain → lendimain", "premier → primié / primier", "chemin → chimin", "devenir → divenir"]},
+    {"id": "COR-INCORPORATION", "form_keys": ["name", "népée", "dio", "lentour", "lagent", "léglise"], "locator": "N-/D-/L-initial determiner incorporation", "examples": ["âme → name", "épée → népée", "eau → dio", "entour → lentour", "argent → lagent", "église → léglise"]},
+    {"id": "COR-LIAISON-Z", "form_keys": ["zapotres", "zapotes", "zoreille", "zéponge", "zéclair", "zabitans", "zami", "zenfant"], "locator": "Liaison consonant incorporation (/z/)", "examples": ["apôtres → zapotres/zapotes", "oreille → zoreille", "éponge → zéponge", "éclair → zéclair", "habitants → zabitans", "amis → zami", "enfants → zenfant"]}
+  ]
+}
