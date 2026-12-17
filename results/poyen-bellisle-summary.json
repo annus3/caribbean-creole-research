@@ -1,0 +1,12 @@
+{
+  "scope": "development operations only",
+  "conditions": {
+    "L2": {
+      "valid": 10,
+      "suggest": 10,
+      "first_pass_valid": 10,
+      "routed": 2,
+      "failed": 2
+    }
+  }
+}
