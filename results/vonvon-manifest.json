@@ -1,0 +1,91 @@
+{
+  "mode": "run",
+  "created_at_utc": "2026-11-22T17:59:59.327680+00:00",
+  "model_identity": {
+    "model": "qwen3:8b-q4_K_M",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "ollama_version": "0.13.0",
+    "think": false,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "timeout_seconds": 120
+  },
+  "hardware": "arm64",
+  "python": "3.15.2",
+  "input_hashes": {
+    "targets": "1c22eaee0d6b74eb5f8b1859ba4f38cef3d71f8f7ad3009aa36e6d634ab6c0d3",
+    "rules": "2f0e75b1e084b112c9c13d3f3908c273ede5749ea76ca0af99a49b5f4b60e2de",
+    "system": "3c8fe24c468a1ca2988670ffaadfcb01282b853476471865b70058464436a6b3",
+    "source": "d9ab005d58d570a523efab64abb9f61b9d4fbc18ea5d01cb8c36f73d156b46cf",
+    "baseline": "7fecf6b76176f3d4e23e9a42e54938a7f35b62df83b566df1634265d38cb7f7b",
+    "coding_note": "3843b9d340e864e6651cca7fdc6a755bc20dff0b922dfafddac9fa696aec26d0",
+    "correspondences": "e70460ea8a12c7cbb53a08378d87329e5195055fc4f4a108319a5c43e0b2ede8"
+  },
+  "runner_sha256": "6dea7f29b0725ed2ace109f3d41892801bcee06b3c5740063118dd96828e9e9d",
+  "schema_sha256": "ccecd9be80063ef6ec5d117eb91049101cb6692496dd270e3007d6714b37539f",
+  "guideline_version": "creoles-pos-draft-v1",
+  "target_register_version": "development-v1",
+  "selection": {
+    "version": "development-v1",
+    "source_id": "memoires-vonvon-pilot",
+    "source_sha256": "d9ab005d58d570a523efab64abb9f61b9d4fbc18ea5d01cb8c36f73d156b46cf",
+    "split": "development",
+    "sharing": "local_only",
+    "targets": [
+      {
+        "id": "H002:1"
+      },
+      {
+        "id": "H002:2"
+      },
+      {
+        "id": "H002:3"
+      },
+      {
+        "id": "H002:19"
+      },
+      {
+        "id": "H003:6"
+      },
+      {
+        "id": "H003:16"
+      },
+      {
+        "id": "H003:24"
+      },
+      {
+        "id": "H003:25",
+        "route": "BOUNDARY_REVIEW"
+      },
+      {
+        "id": "H003:35"
+      },
+      {
+        "id": "H004:9"
+      },
+      {
+        "id": "H005:5",
+        "route": "LANGUAGE_REVIEW"
+      },
+      {
+        "id": "H006:7"
+      },
+      {
+        "id": "H006:21"
+      },
+      {
+        "id": "H007:2"
+      }
+    ]
+  },
+  "conditions": [
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "source_rows_checked": 195
+}
