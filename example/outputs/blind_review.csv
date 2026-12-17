@@ -1,0 +1,5 @@
+﻿source_sha256,source_id,span_id,target_id,form,char_start,char_end,context,guideline_version,boundary_decision,reference_upos,reviewer,review_reason
+f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a,constructed-example,DEMO001,DEMO001:2,ka,6,8,Aline ka li liv la.,creoles-pos-draft-v1,,,,
+f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a,constructed-example,DEMO001,DEMO001:4,liv,12,15,Aline ka li liv la.,creoles-pos-draft-v1,,,,
+f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a,constructed-example,DEMO002,DEMO002:1,Yo,20,22,Yo wè liv714 la.,creoles-pos-draft-v1,,,,
+f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a,constructed-example,DEMO002,DEMO002:3,liv714,26,32,Yo wè liv714 la.,creoles-pos-draft-v1,,,,
