@@ -1,0 +1,12 @@
+SPAN_ID,TOKEN_ID,FORM,CHAR_START,CHAR_END,UPOS_CANDIDATES,STATUS,EVIDENCE,CANDIDATE_PROVENANCE
+DEMO001,1,Aline,0,5,,unresolved,,
+DEMO001,2,ka,6,8,,unresolved,,
+DEMO001,3,li,9,11,,unresolved,,
+DEMO001,4,liv,12,15,,unresolved,,
+DEMO001,5,la,16,18,,unresolved,,
+DEMO001,6,.,18,19,,unresolved,,
+DEMO002,1,Yo,20,22,,unresolved,,
+DEMO002,2,wè,23,25,,unresolved,,
+DEMO002,3,liv714,26,32,,unresolved,,
+DEMO002,4,la,33,35,,unresolved,,
+DEMO002,5,.,35,36,,unresolved,,
