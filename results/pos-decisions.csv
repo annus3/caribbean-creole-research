@@ -1,0 +1,71 @@
+﻿source,run_id,target_id,form,condition,cards_supplied,cards_cited,reply_upos,accepted_upos,outcome,attempts,reason_code,validation_issue
+vonvon,20261122T175959Z-run-021b5f9c,H002:1,ça,L1,,,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:2,moins,L1,,,ADV,ADV,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:3,ca,L1,,,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:19,vini,L1,,,VERB,VERB,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H003:6,ka,L1,,,ADV,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H003:16,yo,L1,,,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H003:24,pas,L1,,,AUX,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H003:25,ainmin714,L1,,,,,routed,0,BOUNDARY_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H003:35,yo,L1,,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H004:9,baille,L1,,,VERB,VERB,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H005:5,n’ai,L1,,,,,routed,0,LANGUAGE_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H006:7,ou,L1,,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H006:21,vini,L1,,,VERB,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H007:2,Ça,L1,,,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:1,ça,L2,POS-CA,POS-CA,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:2,moins,L2,POS-MOIN,POS-MOIN,ADJ,ADJ,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:3,ca,L2,POS-CA,POS-CA,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:19,vini,L2,,,VERB,VERB,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H003:6,ka,L2,PILOT-TMA,PILOT-TMA,AUX,AUX,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H003:16,yo,L2,PILOT-YO,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H003:24,pas,L2,POS-PA,POS-PA,AUX,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H003:25,ainmin714,L2,,,,,routed,0,BOUNDARY_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H003:35,yo,L2,PILOT-YO,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H004:9,baille,L2,POS-BA,POS-BA,VERB,VERB,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H005:5,n’ai,L2,,,,,routed,0,LANGUAGE_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H006:7,ou,L2,POS-OU-I,POS-OU-I,PRON,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H006:21,vini,L2,,,VERB,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H007:2,Ça,L2,POS-CA,POS-CA,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H002:1,ça,L3,POS-CA,POS-CA,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:2,moins,L3,POS-MOIN,POS-MOIN,ADJ,ADJ,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:3,ca,L3,POS-CA,POS-CA,PRON,PRON,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H002:19,vini,L3,COR-FINAL-R,COR-FINAL-R,VERB,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H003:6,ka,L3,PILOT-TMA,PILOT-TMA,AUX,AUX,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H003:16,yo,L3,PILOT-YO,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H003:24,pas,L3,POS-PA,POS-PA,AUX,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H003:25,ainmin714,L3,,,,,routed,0,BOUNDARY_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H003:35,yo,L3,PILOT-YO,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+vonvon,20261122T175959Z-run-021b5f9c,H004:9,baille,L3,POS-BA,POS-BA,VERB,VERB,suggested,1,SUPPORTED,
+vonvon,20261122T175959Z-run-021b5f9c,H005:5,n’ai,L3,,,,,routed,0,LANGUAGE_REVIEW,
+vonvon,20261122T175959Z-run-021b5f9c,H006:7,ou,L3,POS-OU-I,POS-OU-I,PRON,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H006:21,vini,L3,COR-FINAL-R,COR-FINAL-R,VERB,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+vonvon,20261122T175959Z-run-021b5f9c,H007:2,Ça,L3,POS-CA,POS-CA,PRON,,rejected,2,SUPPORTED,Quote differs from source
+poyen-bellisle,20261217T075513Z-run-89413870,P001:14,i,L2,POS-OU-I,POS-OU-I,PRON,PRON,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P001:16,ka,L2,PILOT-TMA,PILOT-TMA,AUX,AUX,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P002:13,manfouben689,L2,,,,,routed,0,BOUNDARY_REVIEW,
+poyen-bellisle,20261217T075513Z-run-89413870,P003:7,yo,L2,PILOT-YO,PILOT-YO,PRON,,rejected,2,SUPPORTED,Quote differs from source
+poyen-bellisle,20261217T075513Z-run-89413870,P003:8,pa,L2,POS-PA,POS-PA,AUX,AUX,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P003:11,pé,L2,,,VERB,VERB,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P004:3,ou,L2,POS-OU-I,POS-OU-I,PRON,PRON,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P004:28,to,L2,POS-MOIN,POS-MOIN,PRON,,rejected,2,SUPPORTED,Quote differs from source
+poyen-bellisle,20261217T075513Z-run-89413870,P005:14,ké,L2,PILOT-TMA,PILOT-TMA,AUX,AUX,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P005:16,ba,L2,POS-BA,POS-BA,VERB,VERB,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P006:1,a,L2,POS-A,POS-A,PRON,PRON,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P006:7,a,L2,POS-A,POS-A,PRON,PRON,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P007:9,bini,L2,,,VERB,VERB,suggested,1,SUPPORTED,
+poyen-bellisle,20261217T075513Z-run-89413870,P008:2,parlerons,L2,,,,,routed,0,LANGUAGE_REVIEW,
+dakoe,20261217T125619Z-run-0d49a091,D001:6,a,L2,POS-A,POS-A,ADP,ADP,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D001:21,ca,L2,POS-CA,POS-CA,ADV,ADV,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D002:1,mon,L2,,,PRON,PRON,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D002:2,paka,L2,,,NOUN,,rejected,2,CONFLICTING_READINGS,"Status, tag, or reason inconsistent"
+dakoe,20261217T125619Z-run-0d49a091,D002:3,couté,L2,,,VERB,VERB,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D002:19,moune647,L2,,,,,routed,0,BOUNDARY_REVIEW,
+dakoe,20261217T125619Z-run-0d49a091,D003:4,à,L2,POS-A,POS-A,ADP,ADP,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D003:26,moin,L2,POS-MOIN,POS-MOIN,PRON,PRON,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D004:16,sa,L2,,,PRON,,rejected,2,SUPPORTED,Quote differs from source
+dakoe,20261217T125619Z-run-0d49a091,D004:17,ca,L2,POS-CA,POS-CA,PRON,PRON,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D005:24,ca,L2,POS-CA,POS-CA,PRON,,rejected,2,SUPPORTED,Quote omits target occurrence
+dakoe,20261217T125619Z-run-0d49a091,D006:12,to,L2,POS-MOIN,POS-MOIN,PRON,,rejected,2,SUPPORTED,Quote differs from source
+dakoe,20261217T125619Z-run-0d49a091,D006:15,houe,L2,,,VERB,VERB,suggested,1,SUPPORTED,
+dakoe,20261217T125619Z-run-0d49a091,D007:5,cultivateur,L2,,,,,routed,0,LANGUAGE_REVIEW,
