@@ -1,0 +1,13 @@
+{
+  "scope": "Constructed teaching example with illustrative replies. No language model was called.",
+  "conditions": {
+    "L2": {
+      "valid": 2,
+      "abstain": 1,
+      "first_pass_valid": 2,
+      "suggest": 1,
+      "failed": 1,
+      "routed": 1
+    }
+  }
+}
