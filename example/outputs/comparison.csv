@@ -1,0 +1,5 @@
+target_id,form,char_start,char_end,context,legacy_candidates,legacy_top_choice,L2_outcome,L2_upos,L2_reason_code,L2_evidence,L2_note
+DEMO001:2,ka,6,8,Aline ka li liv la.,,,valid,,OPEN_TAG_MAPPING,ka li,Illustrative reply. The marker may contribute aspect and the UPOS mapping is open.
+DEMO001:4,liv,12,15,Aline ka li liv la.,,,valid,NOUN,SUPPORTED,li liv la,Illustrative reply. Liv heads the nominal expression liv la.
+DEMO002:1,Yo,20,22,Yo wè liv714 la.,,,failed,,,,
+DEMO002:3,liv714,26,32,Yo wè liv714 la.,,,routed,,BOUNDARY_REVIEW,,
