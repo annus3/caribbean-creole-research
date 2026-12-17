@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "constructed-example",
+    "span_id": "DEMO001",
+    "context_char_start": 0,
+    "context_char_end": 19,
+    "context": "Aline ka li liv la.",
+    "target": {
+      "id": "DEMO001:2",
+      "form": "ka",
+      "char_start": 6,
+      "char_end": 8
+    },
+    "review_route": null
+  },
+  {
+    "source_id": "constructed-example",
+    "span_id": "DEMO001",
+    "context_char_start": 0,
+    "context_char_end": 19,
+    "context": "Aline ka li liv la.",
+    "target": {
+      "id": "DEMO001:4",
+      "form": "liv",
+      "char_start": 12,
+      "char_end": 15
+    },
+    "review_route": null
+  },
+  {
+    "source_id": "constructed-example",
+    "span_id": "DEMO002",
+    "context_char_start": 20,
+    "context_char_end": 36,
+    "context": "Yo wè liv714 la.",
+    "target": {
+      "id": "DEMO002:1",
+      "form": "Yo",
+      "char_start": 20,
+      "char_end": 22
+    },
+    "review_route": null
+  },
+  {
+    "source_id": "constructed-example",
+    "span_id": "DEMO002",
+    "context_char_start": 20,
+    "context_char_end": 36,
+    "context": "Yo wè liv714 la.",
+    "target": {
+      "id": "DEMO002:3",
+      "form": "liv714",
+      "char_start": 26,
+      "char_end": 32
+    },
+    "review_route": "BOUNDARY_REVIEW"
+  }
+]
