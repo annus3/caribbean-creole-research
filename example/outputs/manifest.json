@@ -1,0 +1,51 @@
+{
+  "mode": "run",
+  "created_at_utc": "2026-12-17T09:16:59.032114+00:00",
+  "model_identity": {
+    "model": "Illustrative replies written for this guide",
+    "response_origin": "constructed teaching example"
+  },
+  "hardware": "arm64",
+  "python": "3.15.2",
+  "input_hashes": {
+    "targets": "ddda92914574fc4c4624682a3be5f8a13da501394e360a0b8b73a5916584cd27",
+    "rules": "2f0e75b1e084b112c9c13d3f3908c273ede5749ea76ca0af99a49b5f4b60e2de",
+    "system": "3c8fe24c468a1ca2988670ffaadfcb01282b853476471865b70058464436a6b3",
+    "source": "f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a",
+    "baseline": "d884e2e8424c8d41629fd1599181d3687a6e7704f771b3629c2ae821ff984e37",
+    "coding_note": "3843b9d340e864e6651cca7fdc6a755bc20dff0b922dfafddac9fa696aec26d0",
+    "correspondences": "e70460ea8a12c7cbb53a08378d87329e5195055fc4f4a108319a5c43e0b2ede8"
+  },
+  "runner_sha256": "4a2afc075e8c35cdfcc902c2c368fb0561d908757417b619f4444018b209eb07",
+  "schema_sha256": "ccecd9be80063ef6ec5d117eb91049101cb6692496dd270e3007d6714b37539f",
+  "guideline_version": "creoles-pos-draft-v1",
+  "target_register_version": "constructed-example-v1",
+  "selection": {
+    "version": "constructed-example-v1",
+    "source_id": "constructed-example",
+    "source_file": "source.txt",
+    "source_sha256": "f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a",
+    "split": "development",
+    "sharing": "local_only",
+    "selection_note": "Constructed teaching passage with illustrative responses. This example did not invoke a language model.",
+    "targets": [
+      {
+        "id": "DEMO001:2"
+      },
+      {
+        "id": "DEMO001:4"
+      },
+      {
+        "id": "DEMO002:1"
+      },
+      {
+        "id": "DEMO002:3",
+        "route": "BOUNDARY_REVIEW"
+      }
+    ]
+  },
+  "conditions": [
+    "L2"
+  ],
+  "source_rows_checked": 11
+}
