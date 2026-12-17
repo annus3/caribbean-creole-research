@@ -4,7 +4,7 @@
 
 ## Research context
 
-CREOLES concerns French-based Caribbean Creoles in historical sources. The wider project design connects archival material and Zotero metadata to text preparation, MAXQDA annotation, TEI exchange, and a digital atlas. Within that workflow, the pilot prepares grammatical suggestions for individual occurrences and gives linguists a way to review them. [CREOLES project description](https://anr.fr/Projet-ANR-25-FRAL-0004)
+CREOLES concerns French-based Caribbean Creoles in historical sources. The wider project design connects archival material and Zotero metadata to text preparation, MAXQDA annotation, TEI exchange, and a digital atlas. Within that workflow, the pilot prepares grammatical suggestions for individual occurrences and gives linguists a way to review them.
 
 Earlier project notebooks cover corpus exploration, human annotation, and tokenization. They include examples from Haitian Autogramm and supervised POS classification for Naija. This historical pilot uses an existing Qwen3 model with task-specific prompts and selected historical occurrences. A separate study of modern Martinican Creole provides broader context for the POS ambiguity discussed here. [Mompelat’s Martinican Creole benchmark](https://aclanthology.org/2025.clasp-main.1/)
 
