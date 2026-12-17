@@ -1,0 +1,24 @@
+{
+  "version": "constructed-example-v1",
+  "source_id": "constructed-example",
+  "source_file": "source.txt",
+  "source_sha256": "f5b37fc6d3036993e6296aeaf6c600d0c5ae2b9b6653f38959b12ad1f53f952a",
+  "split": "development",
+  "sharing": "local_only",
+  "selection_note": "Constructed teaching passage with illustrative responses. This example did not invoke a language model.",
+  "targets": [
+    {
+      "id": "DEMO001:2"
+    },
+    {
+      "id": "DEMO001:4"
+    },
+    {
+      "id": "DEMO002:1"
+    },
+    {
+      "id": "DEMO002:3",
+      "route": "BOUNDARY_REVIEW"
+    }
+  ]
+}
