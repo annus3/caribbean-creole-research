@@ -1,0 +1,71 @@
+{
+  "type": "object",
+  "properties": {
+    "target_id": {
+      "type": "string"
+    },
+    "form": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "suggest",
+        "abstain"
+      ]
+    },
+    "upos": {
+      "enum": [
+        "ADJ",
+        "ADP",
+        "ADV",
+        "AUX",
+        "CCONJ",
+        "DET",
+        "INTJ",
+        "NOUN",
+        "NUM",
+        "PART",
+        "PRON",
+        "PROPN",
+        "PUNCT",
+        "SCONJ",
+        "SYM",
+        "VERB",
+        null
+      ]
+    },
+    "reason_code": {
+      "enum": [
+        "SUPPORTED",
+        "INSUFFICIENT_CONTEXT",
+        "OPEN_TAG_MAPPING",
+        "CONFLICTING_READINGS",
+        "BOUNDARY_REVIEW",
+        "LANGUAGE_REVIEW"
+      ]
+    },
+    "evidence_quote": {
+      "type": "string"
+    },
+    "rule_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "target_id",
+    "form",
+    "status",
+    "upos",
+    "reason_code",
+    "evidence_quote",
+    "rule_ids",
+    "note"
+  ]
+}
