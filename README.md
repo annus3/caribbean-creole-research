@@ -7,6 +7,7 @@ CREOLES studies speech in and discourse on French-based Caribbean Creoles from t
 | If you want to… | Open this page |
 | --- | --- |
 | See what we built and what the pilot found | [Pilot results](docs/results.md) |
+| See how we propose to compare versions and choose one for linguistic review | [Evaluation benchmarks and version selection](docs/evaluation-benchmarks.md) |
 | Follow one word from source text to a review sheet | [Worked example](example/README.md) |
 | Open the three transcriptions, find the references in FAUbox, or look up input columns | [Inputs and data dictionary](docs/inputs.md) |
 | Understand what L1, L2, and L3 give the model | [Prompt conditions and rule cards](docs/prompts-and-rules.md#the-three-prompt-conditions) |
